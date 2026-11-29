@@ -5,7 +5,7 @@
 // Envoi des demandes via Web3Forms (https://web3forms.com).
 // Les demandes arrivent par email à l'adresse liée à cette clé.
 const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
-const WEB3FORMS_KEY = ''; // À REMPLIR : clé Web3Forms liée à renovationmontigny@gmail.com
+const WEB3FORMS_KEY = 'db51a65c-347d-4587-a816-e74b714357e5';
 
 // Pixel Meta (facultatif). Vide = pas de pixel ni de bandeau cookies.
 const PIXEL_ID = ''; // À REMPLIR : identifiant du pixel Meta de Rénovation IDF
