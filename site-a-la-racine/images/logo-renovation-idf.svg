@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 136" role="img" aria-label="Rénovation IDF">
+  <!-- Toits -->
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="52" y="14" width="13" height="26" fill="#3DA5EE"/>
+    <path d="M14 66 L102 8 L190 66" stroke="#3DA5EE" stroke-width="11"/>
+    <path d="M38 68 L102 26 L166 68" stroke="#1F2C7A" stroke-width="6"/>
+    <path d="M150 58 L208 20 L270 62" stroke="#3DA5EE" stroke-width="10"/>
+    <path d="M168 62 L208 36 L248 62" stroke="#1F2C7A" stroke-width="5"/>
+  </g>
+  <g fill="#1F2C7A">
+    <rect x="90" y="42" width="10" height="10"/><rect x="103" y="42" width="10" height="10"/>
+    <rect x="90" y="55" width="10" height="10"/><rect x="103" y="55" width="10" height="10"/>
+    <rect x="200" y="44" width="7" height="7"/><rect x="209" y="44" width="7" height="7"/>
+    <rect x="200" y="53" width="7" height="7"/><rect x="209" y="53" width="7" height="7"/>
+    <rect x="4" y="72" width="312" height="6"/>
+  </g>
+  <!-- RÉNOVATION IDF -->
+  <text x="4" y="120" font-family="'Arial Black', 'Arial', 'Helvetica Neue', Helvetica, sans-serif" font-weight="900" font-size="35" fill="#1F2C7A" textLength="214" lengthAdjust="spacingAndGlyphs">RÉNOVATION</text>
+  <rect x="226" y="86" width="90" height="42" rx="6" fill="#3DA5EE"/>
+  <text x="271" y="120" text-anchor="middle" font-family="'Arial Black', 'Arial', 'Helvetica Neue', Helvetica, sans-serif" font-weight="900" font-size="34" fill="#fff" textLength="70" lengthAdjust="spacingAndGlyphs">IDF</text>
+</svg>
